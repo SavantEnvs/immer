@@ -1,0 +1,6 @@
+project: savantenvs/immer
+target: map-st-str-conflict
+cmds:
+  - cmd: /mayhem/build-fuzz/map-st-str-conflict
+    libfuzzer: true
+    timeout: 5

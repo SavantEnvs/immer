@@ -1,0 +1,6 @@
+project: savantenvs/immer
+target: vector-gc
+cmds:
+  - cmd: /mayhem/build-fuzz/vector-gc
+    libfuzzer: true
+    timeout: 5

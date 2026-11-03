@@ -1,0 +1,6 @@
+project: savantenvs/immer
+target: map-st-str
+cmds:
+  - cmd: /mayhem/build-fuzz/map-st-str
+    libfuzzer: true
+    timeout: 5

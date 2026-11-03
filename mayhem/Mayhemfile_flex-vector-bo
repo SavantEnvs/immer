@@ -1,0 +1,6 @@
+project: savantenvs/immer
+target: flex-vector-bo
+cmds:
+  - cmd: /mayhem/build-fuzz/flex-vector-bo
+    libfuzzer: true
+    timeout: 5
