@@ -1,0 +1,6 @@
+project: savantenvs/immer
+target: set-gc
+cmds:
+  - cmd: /mayhem/build-fuzz/set-gc
+    libfuzzer: true
+    timeout: 5

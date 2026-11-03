@@ -1,0 +1,6 @@
+project: savantenvs/immer
+target: map-gc
+cmds:
+  - cmd: /mayhem/build-fuzz/map-gc
+    libfuzzer: true
+    timeout: 5

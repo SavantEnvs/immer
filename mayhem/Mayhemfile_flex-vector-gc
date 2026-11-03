@@ -1,0 +1,6 @@
+project: savantenvs/immer
+target: flex-vector-gc
+cmds:
+  - cmd: /mayhem/build-fuzz/flex-vector-gc
+    libfuzzer: true
+    timeout: 5

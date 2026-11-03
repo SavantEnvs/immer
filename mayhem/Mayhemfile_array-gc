@@ -1,0 +1,6 @@
+project: savantenvs/immer
+target: array-gc
+cmds:
+  - cmd: /mayhem/build-fuzz/array-gc
+    libfuzzer: true
+    timeout: 5
